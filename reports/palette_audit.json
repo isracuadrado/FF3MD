@@ -1,0 +1,34 @@
+{
+  "backend": "stdlib",
+  "levels_9bit": [
+    0,
+    36,
+    73,
+    109,
+    146,
+    182,
+    219,
+    255
+  ],
+  "total_sprites": 1,
+  "warnings_count": 0,
+  "sprites": [
+    {
+      "file": "cursor_placeholder.png",
+      "res_name": "spr_cursor_placeholder",
+      "width": 16,
+      "height": 16,
+      "unique_9bit_colors": 4,
+      "exceeds_15_opaque_colors": false,
+      "multiple_of_8": true,
+      "indexed_4bit": true,
+      "palette_hex": [
+        "#000024",
+        "#FFFFFF",
+        "#496DDB",
+        "#FFB649"
+      ],
+      "warnings": []
+    }
+  ]
+}
