@@ -1,0 +1,46 @@
+{
+  "driver": "XGM2",
+  "valid_rates_hz": [
+    6650,
+    13300
+  ],
+  "total_sfx": 3,
+  "total_music": 0,
+  "issues_count": 0,
+  "sfx": [
+    {
+      "file": "sfx_hit.wav",
+      "res_name": "sfx_hit",
+      "channels": 1,
+      "sample_width_bits": 8,
+      "sample_rate_hz": 13300,
+      "xgm2_target_rate_hz": 13300,
+      "pcm_bytes": 1536,
+      "aligned_256": true,
+      "issues": []
+    },
+    {
+      "file": "sfx_step.wav",
+      "res_name": "sfx_step",
+      "channels": 1,
+      "sample_width_bits": 8,
+      "sample_rate_hz": 13300,
+      "xgm2_target_rate_hz": 13300,
+      "pcm_bytes": 1024,
+      "aligned_256": true,
+      "issues": []
+    },
+    {
+      "file": "sfx_ui_cursor.wav",
+      "res_name": "sfx_ui_cursor",
+      "channels": 1,
+      "sample_width_bits": 8,
+      "sample_rate_hz": 13300,
+      "xgm2_target_rate_hz": 13300,
+      "pcm_bytes": 768,
+      "aligned_256": true,
+      "issues": []
+    }
+  ],
+  "music": []
+}
