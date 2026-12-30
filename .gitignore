@@ -1,0 +1,14 @@
+# SGDK build artifacts
+out/
+src/boot/
+res/*.h
+res/*.rs
+res/*.d
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

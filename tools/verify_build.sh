@@ -127,8 +127,17 @@ if ! command -v make >/dev/null 2>&1; then
   exit 1
 fi
 
-if ! command -v m68k-elf-gcc >/dev/null 2>&1; then
-  echo "[ERROR] No se encontro 'm68k-elf-gcc' en PATH (ni en $GDK/bin)." >&2
+if command -v m68k-elf-gcc >/dev/null 2>&1; then
+  CC_BIN="$(command -v m68k-elf-gcc)"
+elif [[ -x "$GDK/bin/gcc.exe" || -x "$GDK/bin/gcc" ]]; then
+  CC_BIN="$(command -v gcc)"
+else
+  echo "[ERROR] No se encontro 'm68k-elf-gcc' en PATH ni 'gcc' en $GDK/bin." >&2
+  exit 1
+fi
+
+if ! command -v java >/dev/null 2>&1; then
+  echo "[ERROR] No se encontro 'java' en PATH (requerido por rescomp.jar de SGDK)." >&2
   exit 1
 fi
 
@@ -136,7 +145,8 @@ echo "[OK] Proyecto:     $PROJECT_ROOT"
 echo "[OK] GDK:          $GDK"
 echo "[OK] makefile.gen: $GDK_MK"
 echo "[OK] make:         $(command -v make)"
-echo "[OK] m68k-elf-gcc: $(command -v m68k-elf-gcc)"
+echo "[OK] compilador:   $CC_BIN"
+echo "[OK] java:         $(command -v java)"
 
 echo "--- Ejecutando: make clean ---"
 make clean
