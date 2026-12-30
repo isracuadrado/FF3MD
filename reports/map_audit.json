@@ -1,0 +1,12 @@
+{
+  "source": "assets_raw/maps/village_demo.json",
+  "id": "village_demo",
+  "width_metatiles": 32,
+  "height_metatiles": 32,
+  "width_pixels": 512,
+  "height_pixels": 512,
+  "metatile_count": 8,
+  "trigger_count": 3,
+  "estimated_rom_bytes": 1128,
+  "warnings": []
+}
